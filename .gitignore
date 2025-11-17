@@ -1,0 +1,4 @@
+*.txt
+ .env >> .gitinore
+echo  .env
+ .env
